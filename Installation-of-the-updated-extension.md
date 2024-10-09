@@ -1,5 +1,8 @@
 Suggested installation guide: https://www.linuxuprising.com/2021/02/how-to-install-fildem-global-menu-and.html
 
+On Step 2, get release from this repo instead:
+https://github.com/Weather-OS/Fildem-v2
+
 After Step 2, execute:
 ```bash
 git clone https://github.com/Sominemo/Fildem-Gnome-45.git
