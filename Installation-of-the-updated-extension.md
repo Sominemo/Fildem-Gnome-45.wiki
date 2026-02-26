@@ -1,5 +1,9 @@
 Suggested installation guide: https://www.linuxuprising.com/2021/02/how-to-install-fildem-global-menu-and.html
 
+Before Step 2, you might need to install setuptools.
+- Ubuntu: `sudo apt-get install -y python-setuptools`
+- Fedora: `sudo dnf install python-setuptools`
+
 On Step 2, get release from this repo instead:
 https://github.com/Weather-OS/Fildem-v2
 
