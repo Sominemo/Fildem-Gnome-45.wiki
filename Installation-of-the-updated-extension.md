@@ -1,3 +1,6 @@
+> [!NOTE]
+> Check out a modern global menu extension instead: https://github.com/Unmade760/orbit-global-menu. 
+
 Suggested installation guide: https://www.linuxuprising.com/2021/02/how-to-install-fildem-global-menu-and.html
 
 Before Step 2, you might need to install setuptools.
