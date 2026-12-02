@@ -1,5 +1,7 @@
 > [!NOTE]
-> Check out a modern global menu extension instead: https://github.com/Unmade760/orbit-global-menu. 
+> Check out a modern global menu extensions instead: 
+> - https://github.com/Unmade760/orbit-global-menu
+> - https://github.com/ShiroOSL/global-menu-for-gnome 
 
 Suggested installation guide: https://www.linuxuprising.com/2021/02/how-to-install-fildem-global-menu-and.html
 
