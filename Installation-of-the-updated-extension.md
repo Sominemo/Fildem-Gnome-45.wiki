@@ -1,5 +1,5 @@
 > [!NOTE]
-> Check out a modern global menu extensions instead: 
+> Check out modern global menu extensions instead: 
 > - https://github.com/Unmade760/orbit-global-menu
 > - https://github.com/ShiroOSL/global-menu-for-gnome 
 
